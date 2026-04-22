@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AOE2 数据中心 - 帝国时代2排行榜</title>
+    <meta name="description" content="Age of Empires II Definitive Edition 数据统计平台，包含排行榜、文明统计、地图分析等。" />
+    <meta name="keywords" content="AOE2,帝国时代2,排行榜,文明胜率,地图统计" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://aoestats.io/" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+
+    <!-- Structured Data / JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "AOE2 数据中心",
+      "alternateName": "Age of Empires II Definitive Edition Statistics",
+      "url": "https://aoestats.io/",
+      "description": "帝国时代2 决定版数据统计平台，包含排行榜、文明统计、地图分析等",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://aoestats.io/player?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+
+    <!-- 平滑滚动 -->
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
